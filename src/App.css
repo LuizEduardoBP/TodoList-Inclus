@@ -1,0 +1,165 @@
+.app-container {
+  min-height: 100vh;
+  background-color: #f9fafb;
+  padding: 1.5rem;
+  display: grid;
+  gap: 2rem;
+  max-width: 72rem;
+  margin-left: auto;
+  margin-right: auto;
+  align-items: start;
+}
+
+@media (min-width: 768px) {
+  .app-container {
+    padding: 3rem;
+    grid-template-columns: 350px 1fr;
+  }
+}
+
+.todo-container {
+  background-color: #ffffff;
+  padding: 2rem;
+  border-radius: 1rem;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  border: 1px solid #d1d5db;
+  width: 100%;
+}
+
+.todo-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 0.25rem;
+}
+
+.todo-subtitle {
+  color: #6b7280;
+  font-size: 0.875rem;
+  margin-bottom: 1.5rem;
+}
+
+.todo-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+}
+
+.todo-empty {
+  text-align: center;
+  font-size: 0.875rem;
+  color: #9ca3af;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+
+.todo-item {
+  display: flex;
+  align-items: center;
+  padding: 0.875rem;
+  border: 1px solid transparent;
+  border-radius: 0.75rem;
+  cursor: pointer;
+  transition: all 0.15s ease-in-out;
+  user-select: none;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.todo-item.pending {
+  background-color: #ffffff;
+  border-color: #9ca3af;
+  color: #111827;
+}
+
+.todo-item.pending:hover {
+  border-color: #d1d5db;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+}
+
+.todo-item.completed {
+  background-color: #f9fafb;
+  border-color: #d1d5db;
+  color: #9ca3af;
+  text-decoration: line-through;
+}
+
+.card-perfil {
+  background-color: #ffffff;
+  border-radius: 1rem;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  border: 1px solid #d1d5db;
+  padding: 1.5rem;
+  max-width: 24rem;
+  text-align: center;
+}
+
+.card-perfil-img {
+  width: 6rem;
+  height: 6rem;
+  border-radius: 9999px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 1rem;
+  object-fit: cover;
+  box-shadow: 0 0 0 2px #ffffff, 0 0 0 4px #2563eb;
+}
+
+.card-perfil-nome {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #111827;
+}
+
+.card-perfil-cargo {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #2563eb;
+  margin-bottom: 0.75rem;
+}
+
+.card-perfil-bio {
+  color: #4b5563;
+  font-size: 0.875rem;
+  line-height: 1.625;
+}
+
+.todo-form {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.todo-input {
+  flex: 1 1 0%;
+  padding: 0.625rem 1rem;
+  background-color: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.75rem;
+  outline: none;
+  font-size: 0.875rem;
+  transition: all 0.15s ease-in-out;
+}
+
+.todo-input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2);
+}
+
+.todo-button {
+  padding: 0.625rem 1.25rem;
+  background-color: #2563eb;
+  color: #ffffff;
+  font-weight: 500;
+  border-radius: 0.75rem;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  transition: background-color 0.15s ease-in-out;
+  font-size: 0.875rem;
+}
+
+.todo-button:hover {
+  background-color: #1d4ed8;
+}
